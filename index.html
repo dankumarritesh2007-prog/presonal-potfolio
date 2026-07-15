@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ritesh Kumar Dan — Portfolio, Productivity &amp; Shop</title>
+  <meta name="description" content="Personal portfolio of Ritesh Kumar Dan — full-stack builder, featuring a task manager and product showcase." />
+
+  <!-- Google Fonts: Space Grotesk for display, Inter for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Skip link for keyboard/screen-reader users -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#home" class="nav-logo" aria-label="Go to top">RK<span class="logo-dot">.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#todo" class="nav-link">Productivity</a></li>
+        <li><a href="#shop" class="nav-link">Shop</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow hero-glow--primary"></div>
+        <div class="hero-glow hero-glow--accent"></div>
+      </div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">Full-Stack Developer &amp; Builder</p>
+        <h1 class="hero-title">
+          Hi, I'm Ritesh —<br />
+          <span class="typing-wrap">I build <span id="typingText" class="typing-text" aria-live="polite"></span><span class="typing-cursor" aria-hidden="true">|</span></span>
+        </h1>
+        <p class="hero-subtitle">
+          CSE undergrad crafting AI-powered products, IoT systems, and rural-tech
+          platforms — from concept to deployed code.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">About Me</p>
+        <h2 class="section-title reveal">Engineering things that matter to real people.</h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a second-semester B.Tech CSE student at Ramgarh Engineering College,
+              JUT Ranchi. My work sits at the intersection of applied AI, geospatial
+              data, and everyday problems — from crop advisory systems for smallholder
+              farmers to logistics platforms for rural road networks.
+            </p>
+            <p>
+              I lead hackathon teams end-to-end: research, architecture, prototyping,
+              and pitching. Outside of building, I'm sharpening my competitive
+              programming and public-speaking craft — treating both as engineering
+              disciplines in their own right.
+            </p>
+          </div>
+
+          <dl class="about-stats reveal">
+            <div class="stat-card">
+              <dt class="stat-number">10+</dt>
+              <dd class="stat-label">Projects Shipped</dd>
+            </div>
+            <div class="stat-card">
+              <dt class="stat-number">2</dt>
+              <dd class="stat-label">Active Internships</dd>
+            </div>
+            <div class="stat-card">
+              <dt class="stat-number">4</dt>
+              <dd class="stat-label">Hackathon Teams Led</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">Skills</p>
+        <h2 class="section-title reveal">Tools I reach for.</h2>
+
+        <div class="skills-grid" role="list">
+          <article class="skill-card reveal" role="listitem">
+            <h3>Frontend</h3>
+            <p>HTML5, CSS3, JavaScript, React.js</p>
+          </article>
+          <article class="skill-card reveal" role="listitem">
+            <h3>Backend</h3>
+            <p>FastAPI, Node.js, REST APIs</p>
+          </article>
+          <article class="skill-card reveal" role="listitem">
+            <h3>AI / ML</h3>
+            <p>PyTorch, LoRA fine-tuning, Isolation Forest</p>
+          </article>
+          <article class="skill-card reveal" role="listitem">
+            <h3>Data &amp; GIS</h3>
+            <p>PostgreSQL, PostGIS, Google Earth Engine, GDAL</p>
+          </article>
+          <article class="skill-card reveal" role="listitem">
+            <h3>DevOps</h3>
+            <p>Docker, AWS, Firebase Cloud Messaging</p>
+          </article>
+          <article class="skill-card reveal" role="listitem">
+            <h3>Security</h3>
+            <p>Kali Linux, Nmap, Wireshark, Burp Suite</p>
+          </article>
+          <article class="skill-card reveal" role="listitem">
+            <h3>Languages</h3>
+            <p>C, C++, Python, JavaScript</p>
+          </article>
+          <article class="skill-card reveal" role="listitem">
+            <h3>Practice</h3>
+            <p>Competitive Programming, System Design Basics</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">Projects</p>
+        <h2 class="section-title reveal">Selected work.</h2>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-thumb" style="--thumb-a:#7C3AED; --thumb-b:#06B6D4;" aria-hidden="true">VD</div>
+            <div class="project-body">
+              <h3>VASUDHA</h3>
+              <p>AI-driven crop monitoring &amp; satellite irrigation advisory using SAR coherence phenology and a Prithvi-LoRA foundation model, built for ISRO BAH 2026.</p>
+              <div class="project-tags">
+                <span class="tag">FastAPI</span><span class="tag">PyTorch</span><span class="tag">GEE</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb" style="--thumb-a:#06B6D4; --thumb-b:#7C3AED;" aria-hidden="true">KD</div>
+            <div class="project-body">
+              <h3>Krishi Doctor</h3>
+              <p>AI farming advisor combining live weather data with LLM reasoning to give smallholder farmers actionable crop guidance.</p>
+              <div class="project-tags">
+                <span class="tag">Open-Meteo</span><span class="tag">LLM API</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb" style="--thumb-a:#7C3AED; --thumb-b:#94A3B8;" aria-hidden="true">FO</div>
+            <div class="project-body">
+              <h3>FinanceOps AI</h3>
+              <p>Stock intelligence dashboard with a "Hindsight Memory" engine that learns from past market reasoning to sharpen future analysis.</p>
+              <div class="project-tags">
+                <span class="tag">GPT-4o</span><span class="tag">Dashboards</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb" style="--thumb-a:#06B6D4; --thumb-b:#0EA5E9;" aria-hidden="true">SW</div>
+            <div class="project-body">
+              <h3>SmartWatt AI</h3>
+              <p>Electricity theft detection system using Isolation Forest anomaly detection on consumption patterns, built with Team ThinkTank.</p>
+              <div class="project-tags">
+                <span class="tag">ML</span><span class="tag">Anomaly Detection</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb" style="--thumb-a:#7C3AED; --thumb-b:#22D3EE;" aria-hidden="true">PO</div>
+            <div class="project-body">
+              <h3>PortOps.ai</h3>
+              <p>Marine logistics agent with an anti-corruption monitoring layer, orchestrated end-to-end in n8n workflows.</p>
+              <div class="project-tags">
+                <span class="tag">n8n</span><span class="tag">Automation</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-thumb" style="--thumb-a:#94A3B8; --thumb-b:#7C3AED;" aria-hidden="true">RL</div>
+            <div class="project-body">
+              <h3>RoadLink Network</h3>
+              <p>Intelligent logistics &amp; road-connectivity platform targeting last-mile rural transport in Jharkhand.</p>
+              <div class="project-tags">
+                <span class="tag">Logistics</span><span class="tag">React</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section section--alt" id="services">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">Services</p>
+        <h2 class="section-title reveal">How I can help.</h2>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">◆</div>
+            <h3>Full-Stack Web Apps</h3>
+            <p>End-to-end web applications — responsive UI, REST APIs, and database design.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">◆</div>
+            <h3>AI Prototypes</h3>
+            <p>Rapid prototyping of AI-powered tools, from LLM integration to model fine-tuning.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">◆</div>
+            <h3>Hackathon Sprints</h3>
+            <p>Team leadership, architecture design, and pitch-ready deliverables under tight deadlines.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">Education</p>
+        <h2 class="section-title reveal">Where I'm learning.</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>B.Tech, Computer Science &amp; Engineering</h3>
+              <p class="timeline-meta">Ramgarh Engineering College, JUT Ranchi — 2nd Semester</p>
+              <p>Studying under NEP 2024, with coursework spanning engineering mathematics, physics, electrical fundamentals, and C programming.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Web Development Internship</h3>
+              <p class="timeline-meta">ApexPlanet Software Pvt. Ltd. — 45 Days</p>
+              <p>Hands-on projects covering responsive layouts, DOM interactivity, and local-storage-backed applications.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3>Cybersecurity &amp; Ethical Hacking Internship</h3>
+              <p class="timeline-meta">ApexPlanet Software Pvt. Ltd. — 60 Days</p>
+              <p>Practical training in Kali Linux, Metasploit, Wireshark, Burp Suite, and Nmap.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ TO-DO / PRODUCTIVITY APP ============ -->
+    <section class="section section--app" id="todo" aria-labelledby="todo-heading">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">Productivity</p>
+        <h2 class="section-title reveal" id="todo-heading">Task Manager</h2>
+        <p class="section-lead reveal">Add, organize, and track your tasks — everything saves automatically to your browser.</p>
+
+        <div class="app-card todo-app reveal">
+
+          <form class="todo-form" id="todoForm">
+            <label for="todoInput" class="visually-hidden">New task</label>
+            <input
+              type="text"
+              id="todoInput"
+              class="todo-input"
+              placeholder="What do you need to do?"
+              autocomplete="off"
+              maxlength="120"
+              required
+            />
+            <button type="submit" class="btn btn--primary btn--sm" id="todoAddBtn">
+              Add Task
+            </button>
+          </form>
+
+          <div class="todo-toolbar">
+            <div class="todo-search">
+              <label for="todoSearch" class="visually-hidden">Search tasks</label>
+              <input type="search" id="todoSearch" placeholder="Search tasks…" autocomplete="off" />
+            </div>
+
+            <div class="todo-filters" role="group" aria-label="Filter tasks">
+              <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+              <button type="button" class="filter-btn" data-filter="active">Active</button>
+              <button type="button" class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+          </div>
+
+          <p class="todo-counter" id="todoCounter" aria-live="polite">0 tasks</p>
+
+          <ul class="todo-list" id="todoList" aria-live="polite">
+            <!-- Tasks injected by script.js -->
+          </ul>
+
+          <p class="todo-empty" id="todoEmpty" hidden>
+            No tasks yet — add your first one above.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCT LISTING / SHOP ============ -->
+    <section class="section section--app section--alt" id="shop" aria-labelledby="shop-heading">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">Shop</p>
+        <h2 class="section-title reveal" id="shop-heading">Product Showcase</h2>
+        <p class="section-lead reveal">A filterable, sortable catalog demo — search, filter by category, and sort by price or rating.</p>
+
+        <div class="shop-toolbar reveal">
+          <div class="shop-search">
+            <label for="productSearch" class="visually-hidden">Search products</label>
+            <input type="search" id="productSearch" placeholder="Search products…" autocomplete="off" />
+          </div>
+
+          <label for="categoryFilter" class="visually-hidden">Filter by category</label>
+          <select id="categoryFilter" class="shop-select">
+            <option value="all">All Categories</option>
+          </select>
+
+          <label for="sortSelect" class="visually-hidden">Sort products</label>
+          <select id="sortSelect" class="shop-select">
+            <option value="default">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Rating: High to Low</option>
+          </select>
+        </div>
+
+        <p class="shop-counter" id="shopCounter" aria-live="polite"></p>
+
+        <div class="product-grid" id="productGrid" aria-live="polite">
+          <!-- Products injected by script.js -->
+        </div>
+
+        <p class="shop-empty" id="shopEmpty" hidden>
+          No products match your search or filters.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <p class="section-eyebrow reveal">Contact</p>
+        <h2 class="section-title reveal">Let's build something.</h2>
+
+        <div class="contact-grid">
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" name="name" required autocomplete="name" />
+              <span class="form-error" id="errorName" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" name="email" required autocomplete="email" />
+              <span class="form-error" id="errorEmail" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="5" required></textarea>
+              <span class="form-error" id="errorMessage" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn--primary">Send Message</button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-info reveal">
+            <h3>Find me elsewhere</h3>
+            <ul class="social-links">
+              <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+              <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter / X</a></li>
+              <li><a href="mailto:hello@example.com">Email</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="footerYear"></span> Ritesh Kumar Dan. Built with HTML, CSS &amp; JavaScript.</p>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top" hidden>↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
